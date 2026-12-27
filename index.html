@@ -357,6 +357,8 @@
             الخاص بجهازك كأي اتصال بالإنترنت. لا تُحفظ تلاواتها على جهازك.</li>
           <li><code>Google Firebase (Cloud Firestore و App Check)</code> — لعدّاد «تحدي المليون صلاة على النبي ﷺ» فقط،
             كما هو موضَّح في قسمه أدناه.</li>
+          <li><code>Google Firebase Cloud Messaging</code> — لاستقبال إشعارات الجديد والتحديثات، كما هو موضَّح في قسمها
+            أدناه.</li>
           <li><code>YouTube (youtube-nocookie.com)</code> — لتشغيل دروس «رحلتك إلى رمضان» بمشغّل يوتيوب المضمَّن
             في وضع الخصوصية المعزَّزة، من قنوات المشايخ الرسمية، وذلك فقط عندما تفتح درسًا. عند التشغيل يتصل جهازك بخوادم
             يوتيوب، وتسري على ذلك
@@ -451,6 +453,19 @@
           الخاص بجهازك وبيانات تقنية عن الطلب، وتعالجها وفق
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">سياسة خصوصية Firebase</a>.
           إذا لم تضغط زر العدّاد فلا يُرسَل منه شيء.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <div class="card-icon">🔔</div>
+          <h2>إشعارات الجديد والتحديثات</h2>
+        </div>
+        <p>
+          يرسل صاحب التطبيق أحيانًا إشعارًا بما هو جديد أو بتحديث، عبر خدمة Google Firebase Cloud Messaging.
+          لاستقبالها يُنشئ Firebase معرّفًا لهذه النسخة من التطبيق على جهازك (Firebase Installation ID)، ويشترك التطبيق
+          في موضوعين عامّين: «الكل» ولغة الواجهة. لا يرتبط هذا المعرّف باسمك ولا بحساب، ولا يُرسل التطبيق معه أي بيانات
+          أخرى. ويمكنك إيقاف هذه الإشعارات من «الإعدادات ← أخبار التطبيق وتحديثاته»، فيلغي التطبيق اشتراكه.
         </p>
       </section>
 
@@ -559,6 +574,8 @@
             recordings are never saved on your device.</li>
           <li><code>Google Firebase (Cloud Firestore, App Check)</code> — only for the "Million Salawat Challenge"
             counter, as described in its section below.</li>
+          <li><code>Google Firebase Cloud Messaging</code> — to receive news and update notifications, as described in
+            its section below.</li>
           <li><code>YouTube (youtube-nocookie.com)</code> — to play the "Your Journey to Ramadan" lessons in YouTube's
             embedded player, in privacy-enhanced mode, from the scholars' official channels, and only when you open a
             lesson. While a video plays your device connects to YouTube's servers, and
@@ -660,6 +677,20 @@
           Google's servers receive your device's IP address and technical data about the request, and process them under
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's privacy terms</a>.
           If you never tap the counter's button, nothing is sent from it.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <div class="card-icon">🔔</div>
+          <h2>News and Update Notifications</h2>
+        </div>
+        <p>
+          The app's owner occasionally sends a notification about something new or an update, through Google Firebase
+          Cloud Messaging. To receive them, Firebase creates an identifier for this installation of the app on your
+          device (Firebase Installation ID), and the app subscribes to two general topics: "all" and the interface
+          language. This identifier is not linked to your name or to any account, and the app sends nothing else with it.
+          You can turn these notifications off in Settings &gt; App News and Updates, and the app unsubscribes.
         </p>
       </section>
 
